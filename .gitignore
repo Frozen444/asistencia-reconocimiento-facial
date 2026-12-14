@@ -1,0 +1,13 @@
+# Configuración de editores
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Archivos temporales y salidas de ejecución
+captura.jpg
+asistencia/registros.txt
